@@ -1,0 +1,17 @@
+<footer>
+        <div class="ref">
+            <a href="https://www.flaticon.com/free-icons/pancakes" title="pancakes icons">Pancakes icons created by
+                Muttaqin
+                - Flaticon</a>
+            <a href="https://www.flaticon.com/free-icons/food" title="food icons">Food icons created by Magnific -
+                Flaticon</a>
+            <a href="https://www.flaticon.com/free-icons/cake" title="cake icons">Cake icons created by iconfield -
+                Flaticon</a>
+            <a href="https://www.flaticon.com/free-icons/shopping-basket" title="shopping basket icons">Shopping basket
+                icons created by Magnific - Flaticon</a>
+            <a href="https://www.flaticon.com/free-icons/house" title="house icons">House icons created by iconixar -
+                Flaticon</a>
+
+            <!-- Images converted to WEBP using https://cloudconvert.com/png-to-webp -->
+        </div>
+    </footer>
